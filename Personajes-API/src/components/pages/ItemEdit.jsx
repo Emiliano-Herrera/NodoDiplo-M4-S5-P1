@@ -42,13 +42,13 @@ const characterSchema = z.object({
 
   description: z
     .string()
-    .max(500, "Máximo 500 caracteres")
+    /* .max(1000, "Máximo 1000 caracteres") */
     .min(4, "Mínimo 4 caracteres")
     .optional()
     .or(z.literal("")),
 
   techniques: z.string().optional(),
-  transformations: z.string().min(4, "Mínimo 4 caracteres").optional(),
+  transformations: z.string().optional(),
   firstAppearance: z.string().min(4, "Mínimo 4 caracteres").optional(),
 
   isAlive: z.boolean(),

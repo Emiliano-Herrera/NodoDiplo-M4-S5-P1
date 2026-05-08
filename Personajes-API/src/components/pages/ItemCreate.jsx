@@ -41,7 +41,7 @@ const characterSchema = z.object({
 
   description: z
     .string()
-    .max(500, "Máximo 500 caracteres")
+    /* .max(1000, "Máximo 1000 caracteres") */
     .min(5, "Mínimo 5 caracteres")
     .optional()
     .or(z.literal("")),
